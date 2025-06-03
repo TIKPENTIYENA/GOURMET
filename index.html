@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Gourmet  - Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Le Gourmet</div>
+        <ul class="nav-links">
+            <li><a href="#accueil" class="active">Accueil</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Le Gourmet </h1>
+            <p>Une expérience culinaire exceptionnelle</p>
+            <a href="#menu" class="btn">Découvrir notre menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2>Notre Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="pictures/entr.jpg" alt="Entrées">
+                    <h3>Entrées</h3>
+                    <p>Découvrez nos entrées raffinées</p>
+                </div>
+                <div class="menu-item">
+                    <img src="pictures/OIP (2).jpg" alt="Plats">
+                    <h3>Plats Principaux</h3>
+                    <p>Des saveurs authentiques</p>
+                </div>
+                <div class="menu-item">
+                    <img src="pictures/dess.jpg" alt="Desserts">
+                    <h3>Desserts</h3>
+                    <p>Une touche sucrée pour finir</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>À Propos de Nous</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Le Gourmet  vous accueille dans une ambiance chaleureuse et raffinée. Notre chef passionné crée des plats authentiques qui mettent en valeur les produits locaux et de saison.</p>
+                    <p>Depuis 2010, nous nous efforçons d'offrir une expérience gastronomique unique à nos clients.</p>
+                </div>
+                <div class="about-image">
+                    <img src="pictures/R.jpg" alt="Notre restaurant">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rue de Locam, Lomé</p>
+                    <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@legourmet.fr</p>
+                    <h3>Horaires</h3>
+                    <p>Mardi - Samedi : 12h00 - 22h30</p>
+                    <p>Dimanche : 12h00 - 23h00</p>
+                    <p>Fermé le lundi</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nom" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Téléphone">
+                    <textarea placeholder="Votre message" required></textarea>
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Le Gourmet </h3>
+                    <p>Une cuisine authentique et raffinée</p>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2024 Le Gourmet  - Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
